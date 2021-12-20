@@ -1,8 +1,10 @@
-Yêu cầu để xây dựng (Nguồn: LFS)
+## B. Yêu cầu
+
+Yêu cầu để xây dựng (lấy ý tưởng từ LFS)
 
 Công cụ build cần thiết: 
 - `bash` (`sh` dẫn đến `bash`) (chưa thử nghiệm với các shell khác như `zsh`,`dash`): shell chính dùng để thao tác và nhập lệnh
-- `gawk` (`awk` dẫn đến `gawk`)
+- `gawk` (`awk` dẫn đến `gawk`) (chưa thử nghiệm với `mawk`): Đại khái là công cụ của GNU để viết những chương trình gọn nhẹ.
 - `m4`, `automake`, `autoconf`: các tools để tạo ra Unix Makefile (với một số packages không có sẵn)
 - `make`/`gmake` (chưa thử nghiệm với `bmake`, `mk`, `ckati`,... hay các Unix Makefile-compatible build system tools khác): Đơn giản là công cụ thực hiện việc biên dịch từ danh sách file, cài đặt chúng.  
 - `meson`: tương tự như `make`/`gmake`, nhưng dựa trên Python và dùng meson.build thay vì Makefile
