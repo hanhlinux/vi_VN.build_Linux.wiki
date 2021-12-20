@@ -12,7 +12,7 @@ Công cụ build cần thiết:
 Các công cụ quản lí dạng nén: 
 - `bzip2`, `gzip`, `tar`, `xz`: Giải nén các tệp nén mã nguồn để build
 
-Các packages chứa các câu lệnh cơ bản: `
+Các packages chứa các câu lệnh cơ bản: 
 - `coreutils`: Các câu lệnh cơ bản của Linux
 - `diffutils`: Câu lệnh `diff`
 - `findutils`: Câu lệnh `find` 
