@@ -1,5 +1,5 @@
 #### D.cross_libc/2.Thủ công
-## b. musl-headers
+## II. musl-headers
 - Tên: musl-1.2.2 (package này là package con của musl)
 - Trích dẫn: Các biến cùng function cơ bản của musl libc. 
 - Depends: không
