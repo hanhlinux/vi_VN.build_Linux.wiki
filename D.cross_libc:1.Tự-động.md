@@ -1,4 +1,4 @@
-#### > D.cross-compiler+libc/
+#### > D.cross_libc/
 ## 1. Tự động
 Có 2 cách build: tự động và thủ công. Cách tự động sẽ sử dụng script từ [firasuke/mussel](https://github.com/firasuke/mussel)
 
