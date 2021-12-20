@@ -1,6 +1,8 @@
 #### > D.cross_libc/
 ## 1. Tự động
-Có 2 cách build: tự động và thủ công. Cách tự động sẽ sử dụng script từ [firasuke/mussel](https://github.com/firasuke/mussel)
+Có 2 cách build: tự động và thủ công. Nếu dùng thủ công thì bỏ qua trang này và ngược lại.
+
+Cách tự động sẽ sử dụng script từ [firasuke/mussel](https://github.com/firasuke/mussel)
 
 ### Quá trình
 - Đầu tiên, clone về bằng việc sử dụng câu lệnh:
