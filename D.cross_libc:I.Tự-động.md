@@ -23,6 +23,6 @@ git clone https://github.com/firasuke/mussel
 
 `--disable-cxx`          : Tắt hỗ trợ C++ (không được dùng)        
 ### Các thành phần được cài đặt
-Thư viện: `/lib/gcc`, `/lib/bfd-plugins`
+Thư viện: `libdeps.so`
 
 Câu lệnh: `x86_64-linux-musl-addr2line`, `x86_64-linux-musl-ar`, `x86_64-linux-musl-as`, `x86_64-linux-musl-c++`, `x86_64-linux-musl-c++filt`, `x86_64-linux-musl-cpp`, `x86_64-linux-musl-elfedit`, `x86_64-linux-musl-g++`, `x86_64-linux-musl-gcc`, `x86_64-linux-musl-gcc-11.2.0`, `x86_64-linux-musl-gcc-ar`, `x86_64-linux-musl-gcc-nm`, `x86_64-linux-musl-gcc-ranlib`, `x86_64-linux-musl-gcov`, `x86_64-linux-musl-gcov-dump`, `x86_64-linux-musl-gcov-tool`, `x86_64-linux-musl-ld`, `x86_64-linux-musl-ld.bfd`, `x86_64-linux-musl-lto-dump`, `x86_64-linux-musl-nm`, `x86_64-linux-musl-objcopy`, `x86_64-linux-musl-objdump`, `x86_64-linux-musl-ranlib`, `x86_64-linux-musl-readelf`, `x86_64-linux-musl-size`, `x86_64-linux-musl-strings`, `x86_64-linux-musl-strip`
