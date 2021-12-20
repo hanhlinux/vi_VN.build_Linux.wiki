@@ -12,6 +12,7 @@ mkdir build/{toolchain,sysroot,sources}
 - Thêm các biến vào `~/.bashrc`: 
 ```
 ARCH=x86_64
+TARGET=$ARCH-linux-musl
 BUILDDIR=<thư mục build>
 SYSROOT=$BUILDDIR/sysroot
 SRCDIR=$BUILDDIR/sources # tiện lợi hơn cho việc "cd" vào thư mục mã nguồn để build
