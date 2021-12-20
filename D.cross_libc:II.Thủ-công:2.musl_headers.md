@@ -11,7 +11,7 @@
 make ARCH=$ARCH prefix=/usr DESTDIR=$SYSROOT install-headers
 ```
 ## Giải thích
-`ARCH=$ARCH` : build headers với cấu trúc tương thích với x86_64
-`prefix=/usr`: Hiểu là thư mục sẽ cài đặt toàn bộ các thư viện kèm các binary lên đó 
-`DESTDIR=$SYSROOT`: Thư mục root 
-`install-headers`: chỉ cài các headers
+- `ARCH=$ARCH` : build headers với cấu trúc tương thích với x86_64
+- `prefix=/usr`: Hiểu là thư mục sẽ cài đặt toàn bộ các thư viện kèm các binary lên đó 
+- `DESTDIR=$SYSROOT`: Thư mục root 
+- `install-headers`: chỉ cài các headers
