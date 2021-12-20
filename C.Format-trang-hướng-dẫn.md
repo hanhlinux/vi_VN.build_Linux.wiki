@@ -13,7 +13,10 @@ câu lệnh cho bước 1
 ```
 ...
 ### Giải thích câu lệnh
-``
+`--arg1`: Tác dụng
+### Thành phần
+Thư viện:
+Câu lệnh:
 
 Trước khi build, cần phải giải nén mã nguồn và `cd` vào thư mục đã được giải nén. Sau khi build xong, quay lại thư mục ban đầu.
 
