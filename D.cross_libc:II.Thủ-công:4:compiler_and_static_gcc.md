@@ -1,14 +1,20 @@
 #### D.cross_libc/II.Thủ công
 ## 4.cross-gcc (compiler + static)
-Tên: gcc-11.2.0 (chỉ lấy các thư viện tĩnh kèm compiler của gcc)
-Thông tin: Trình biên dịch code C/C++ của GNU. 
-Depends: `mpfr`, `mpc`, `gmp`, `isl` (sẽ được cài đi kèm)
-Makedeps: không
-Source: https://ftpmirror.gnu.org/gcc/gcc-11.2.0/gcc-11.2.0.tar.xz
+- Tên: gcc-11.2.0 (chỉ lấy các thư viện tĩnh kèm compiler của gcc)
+- Thông tin: Trình biên dịch code C/C++ của GNU. 
+- Depends: `mpfr`, `mpc`, `gmp`, `isl` (sẽ được cài đi kèm)
+- Makedeps: không
+- Source: 
+https://ftpmirror.gnu.org/gcc/gcc-11.2.0/gcc-11.2.0.tar.xz
+
 https://ftpmirror.gnu.org/gmp/gmp-6.2.1.tar.xz
+
 https://libisl.sourceforge.io/isl-0.24.tar.xz
+
 https://ftpmirror.gnu.org/mpc/mpc-1.2.1_ver.tar.gz
+
 https://www.mpfr.org/mpfr-current/mpfr-4.1.0.tar.xz
+
 https://raw.githubusercontent.com/firasuke/mussel/master/patches/gcc/glaucus/0001-pure64-for-x86-64.patch
 
 ### Quá trình
