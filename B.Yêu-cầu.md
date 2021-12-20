@@ -32,5 +32,7 @@ Các công cụ khác:
 - `sed`: Công cụ sửa văn bản nhanh gọn 
 - `texinfo`: Đại loại là công cụ xử lí các trang hướng dẫn sử dụng được viết dưới dạng `.texi` 
 
+`linux`: phiên bản mới hơn 3.2. Yêu cầu bởi `udev`.
+
 Ngoài ra, sẽ cần thêm các dependencies khác trong khi cài.
 
