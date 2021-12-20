@@ -1,3 +1,4 @@
+## C.Format trang hướng dẫn
 Một page hướng dẫn build sẽ có format như sau:
 ## Mục hiện tại
 - Tên: Tên-"số hiệu phiên bản"
