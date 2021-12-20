@@ -1,5 +1,5 @@
 #### D.cross_libc/2.Thủ công
-## a.Thứ mục root
+## a.Giới hạn thư mục để build
 - Tạo một thư mục `build` ở user home
 > Lưu ý: Nếu thư mục này đã tồn tại, thì xóa nó và tạo lại hoặc tạo thư mục tên khác và phải thay đổi biến SYSROOT ở dưới. 
 ```
