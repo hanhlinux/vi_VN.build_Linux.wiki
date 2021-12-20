@@ -5,6 +5,7 @@
 - Depends: `mpfr`, `mpc`, `gmp`, `isl` (sẽ được cài đi kèm)
 - Makedeps: không
 - Source: 
+
 https://ftpmirror.gnu.org/gcc/gcc-11.2.0/gcc-11.2.0.tar.xz
 
 https://ftpmirror.gnu.org/gmp/gmp-6.2.1.tar.xz
