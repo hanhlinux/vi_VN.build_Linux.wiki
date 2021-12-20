@@ -22,7 +22,7 @@ make install-binutils install-gas install-ld
 ### Giải thích: 
 - `--target=$TARGET`: Biên dịch code cho cấu trúc đã được chọn 
 - `--with-sysroot=$SYSROOT`: Xác định thư mục root.
--`--disable-multilib`: Chỉ hỗ trợ các thư viện x86_64, không có thư viện x86. 
+- `--disable-multilib`: Chỉ hỗ trợ các thư viện x86_64, không có thư viện x86. 
 - `--disable-werror`: Các cảnh báo không được coi là lỗi.
 ### Thành phần
 - Thư viện: `libdeps.so`
